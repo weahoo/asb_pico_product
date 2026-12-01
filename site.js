@@ -168,7 +168,7 @@
       "nav.cta": "获取 Flexhub",
       "lang.label": "语言",
       "hero.eyebrow": "随身 USB · iPad + Apple Pencil · Windows / Mac · 压感绘画",
-      "hero.title": "随身一插，即可开画。<br><span class=\"accent\">iPad + Apple Pencil 变身 Windows / Mac 压感绘图板。</span>",
+      "hero.title": "连接一家人的乐趣。<br><span class=\"accent\">FlexHub，让手机、平板与电脑各展所长。</span>",
       "hero.lead": "把小巧的 FlexHub 插入 Windows 电脑或 Mac 的 USB 接口，iPad 连上 FlexHub 的 Wi-Fi，即可使用 Apple Pencil 带压感绘画。还支持手机无线触控板、快捷键和宏操作，日常无需安装 App。",
       "hero.ctaPrimary": "获取 Flexhub",
       "hero.ctaSecondary": "看看它能做什么",
