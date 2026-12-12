@@ -1,0 +1,29 @@
+/* FlexHub retail alignment; shared hub styles remain untouched. */
+.align-retail{background:#fff;padding:0;border-radius:0}
+.align-retail img{max-width:400px;width:100%;height:auto}
+.align-scenario{padding-block:44px}
+.align-scenario .flexhub-scenario-art{background:#fff}
+.align-scenario .flexhub-scenario-art img{width:100%;height:auto;max-width:430px;margin:auto}
+.align-flow{display:flex;align-items:stretch;gap:8px;margin-top:24px}
+.align-flow>div{border:1px solid #e8e8e8;border-radius:10px;padding:12px 10px;flex:1;min-width:0;overflow-wrap:anywhere}
+.align-flow b,.align-flow span:not(.align-arrow){display:block}
+.align-flow b{font-size:.9rem;margin-bottom:5px}
+.align-flow span:not(.align-arrow){font-size:.78rem;color:#555}
+.align-arrow{align-self:center;color:#ff6a1a;font-weight:700}
+[dir=rtl] .align-arrow{transform:rotate(180deg)}
+.align-compat-grid,.align-extra-grid,.align-support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.align-support-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.align-table{width:100%;border-collapse:collapse;text-align:start;font-size:.94rem}
+.align-table th,.align-table td{border-bottom:1px solid #e8e8e8;padding:13px 8px;text-align:start;vertical-align:top;overflow-wrap:anywhere}
+.align-table th{font-weight:600;width:44%}
+.align-table td{color:#494949}
+.align-panel{border-top:1px solid #e8e8e8;padding-top:16px}
+.align-panel h3,.align-compat-grid h3{font-size:1.12rem;margin:0 0 10px}
+.align-panel p,.align-note{color:#555;font-size:.92rem}
+.align-note{margin-top:20px}
+#customer-voices blockquote{margin:0;padding:10px 16px;border-inline-start:2px solid #ff6a1a;font-size:1.06rem}
+#customer-voices blockquote p{margin:0}
+#support .how-guide{margin-top:24px}
+@media(max-width:780px){.align-compat-grid,.align-extra-grid,.align-support-grid{grid-template-columns:1fr;gap:22px}.align-flow{flex-direction:column}.align-arrow{transform:rotate(90deg)}[dir=rtl] .align-arrow{transform:rotate(90deg)}.align-scenario{padding-block:24px}}
+
+.align-scenario{background:#fff;border-color:#e8e8e8}.align-scenario .eyebrow{background:#fff}[dir=rtl] .align-scenario,[dir=rtl] .align-compat-grid,[dir=rtl] .align-panel,[dir=rtl] #customer-voices,[dir=rtl] #support{text-align:right}

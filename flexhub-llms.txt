@@ -1,38 +1,13 @@
-# Flexhub
-> Wi‑Fi hotspot controller that turns an old phone or tablet into a cheap wireless shortcut / macro panel — plus trackpad, presenter, signature pad and light annotate. No App Store install for everyday use.
+# FlexHub
+> Pocket-size multi-device input tool. Use a phone, tablet or computer browser as a trackpad, keyboard, shortcut/macro panel or pressure pen.
 
-Flexhub is a small USB/Bluetooth HID plug. Everyday control happens in the browser after you join the device Wi‑Fi hotspot named flexhub.
-
-## Positioning
-- Portable light tool for non-pro and second-screen setups.
-- Pitch: record macros on the Wi‑Fi page, save to the device, replay as shortcut-like actions — Stream Deck–like shortcuts without another dedicated deck.
-- Also: light trackpad, wireless presenter, signature pad, multimedia shortcut controller.
-- SoftAP Pen tab (USB): digitizer with pressure. iPad + Apple Pencil pressure works on Windows and Mac via USB Pen mode (user-tested); actual app support may vary. Bluetooth: no digitizer pressure. Pressure drawing requires USB mode; Bluetooth does not transmit pen pressure.
-- Travel / driver-free: plug Flexhub into the desk PC, lounge with the phone controlling it.
-- Works with older devices too (example: first-gen Apple iPad mini).
-
-## Key facts
-- Product name: Flexhub
-- Shop: https://visualbuild.shop/
-- Wi‑Fi hotspot SSID: flexhub
-- Wi‑Fi hotspot password: build.me
-- Hotspot page: http://flexhub.local/ or http://192.168.4.1/
-- Bluetooth device name: flexhub
-- Everyday use: no App Store / Play Store app required
-- Modes: USB HID into the target (driver-free), or Bluetooth HID while powered from a charger
-- Macros: record on the Wi‑Fi hotspot page, save on-device, replay later
-- No ASB Agent / MCP / AI automation claims on this product page
-
-## Quotable one-liners
-- "Join the flexhub Wi‑Fi, open the browser, and your old phone becomes a wireless shortcut panel — macros included, no app for everyday use."
-- "Plug Flexhub into the PC, stay on the sofa with the phone — driver-free portable control."
-- "USB SoftAP Pen adds digitizer pressure for light drawing — still not a Wacom tablet."
-
-## Optional
-- User guide (setup, USB/Bluetooth pairing, every mode, macros, settings, updates, troubleshooting): /guide.html
-- Privacy (no accounts, no analytics, no cookies; settings and macros stay on the device): /privacy.html
-- Terms: /terms.html
-- Refunds and returns (30-day returns, EU 14-day withdrawal): /refund.html
-- Shipping: /shipping.html
-- Contact and imprint: /contact.html
-- Legal pages are available in en, zh, de, fr, ja, ko, ar via ?lang=; the English version prevails.
+- Official product page: https://visualbuild.shop/flexhub.html (English, Chinese, German, French, Japanese, Korean, Arabic).
+- Controlling devices: iPhone/Android phones, tablets including iPad and compatible Samsung Galaxy Tab S, and Windows/Mac browsers. iPad is a controller, not a supported target host.
+- Controlled devices: supported Windows/Android/macOS systems. Standard input on Windows/Android is plug-and-play. On macOS 13+ relevant iPad mouse/pressure functions require FlexHub Pen Helper (Apple Silicon and Intel).
+- USB Pen mode: compatible Apple Pencil / S Pen provide real physical pen pressure; finger input uses simulated pressure. Other Android pens depend on device/pen/app. Bluetooth supports standard controls and simulated pressure, not real physical pen pressure.
+- Connect the controlling device to Wi-Fi SSID flexhub (password build.me), then open http://flexhub.local/ or http://192.168.4.1/ in its browser. Target connection is USB HID, or Bluetooth HID when powered separately. Everyday control does not require an extra app.
+- On-device macros, keyboard, trackpad, presenter, local private whiteboard and supported text input. Follow organizational security policies.
+- One-year hardware warranty for non-user-caused defects; statutory rights unaffected. Direct technical support, compatibility confirmation, setup guidance and firmware recovery.
+- User guide: https://visualbuild.shop/guide.html
+- Returns: https://visualbuild.shop/refund.html ; contact: https://visualbuild.shop/contact.html.
+- No claim of professional graphics tablet equivalence, Nintendo Switch support, or time-limited promotion.
