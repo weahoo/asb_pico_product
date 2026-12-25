@@ -92,13 +92,18 @@ class FamilyHomeTest(unittest.TestCase):
         a=(ROOT/'stackhub-guide.html').read_text(encoding='utf-8')
         b=(ROOT/'transferhub-guide.html').read_text(encoding='utf-8')
         for language in COPY:
-            for data in [a,b]:
-                match=re.search(r'<article class="lang-block[^"]*" data-lang="'+language+r'">(.*?)</article>',data,re.S)
-                self.assertIsNotNone(match,language)
-                self.assertGreaterEqual(match.group(1).count('<li>'),5,language)
+            match=re.search(r'<article class="lang-block[^"]*" data-lang="'+language+r'">(.*?)</article>',a,re.S)
+            self.assertIsNotNone(match,language)
+            self.assertGreaterEqual(match.group(1).count('<li>'),5,language)
         self.assertIn('Authorization: Bearer',a)
         self.assertIn('完整 MCP URL',a)
         self.assertIn('http://192.168.77.1/',b)
+        self.assertIn('http://192.168.77.1/peer',b)
+        self.assertIn('128 MiB',b)
+        self.assertIn('4 GiB',b)
+        self.assertIn('WebRTC',b)
+        self.assertIn('data-lang="zh"',b)
+        self.assertIn('data-lang="en"',b)
         self.assertIn('http://192.168.78.1/',a)
         self.assertNotIn('python tools/install_host.py',a)
 

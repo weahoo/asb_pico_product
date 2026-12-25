@@ -26,6 +26,7 @@ for l,c in packs.items():
   if key=='transfer':actions+=link('transfer/index.html',c['open'])+ '<a class="btn" href="transfer/FlexHub-Offline.zip" download>'+esc(c['zip'])+'</a>'
   subscription=''
   pages[name][l]='<section class="hero"><span class="eyebrow">'+title.upper()+'</span><h1>'+esc(c[key])+'</h1><div class="actions">'+actions+'</div></section>'+subscription+'<section class="section"><h2>'+esc(c['flow'])+'</h2>'+diagram+'</section><section class="section"><h2>'+esc(c['setup'])+'</h2><p>'+esc(c[stem+'setup'])+'</p></section><section class="section"><h2>'+esc(c['limits'])+'</h2><p>'+esc(c[stem+'limits'])+'</p></section><p class="note">'+esc(c['pending'] if key=='transfer' else c['subPending'])+'</p>'
+
   if key=='transfer':pages[name][l]=pages[name][l].replace('<section class="hero">','<section class="hero hub-paper-hero"><div class="hub-paper-copy">',1).replace('</section>','</div><figure class="hub-paper-art" aria-hidden="true"><img src="assets/transferhub-paper-cut.svg" width="400" height="480" alt="" decoding="async"></figure></section>',1)
   if key=='stack':pages[name][l]=render_stackhub(l,marketing[l],c)
   guidebody='<section class="hero"><span class="eyebrow">'+title.upper()+'</span><h1>'+title+' · '+esc(c['guide'])+'</h1><div class="actions">'+link(name+'.html',c['details'])+link('index.html',c['back'])+'</div></section><section class="section"><h2>'+esc(c['setup'])+'</h2><p>'+esc(c[stem+'setup'])+'</p></section><section class="section"><h2>'+esc(c['steps'])+'</h2><ol>'+''.join('<li>'+esc(x)+'</li>' for x in c[stem+'steps'])+'</ol></section>'
@@ -45,4 +46,10 @@ for name,blocks in pages.items():
  if name=="stackhub":page=page.replace("</body>","<script src=\"stackhub-pricing.js\" defer></script></body>")
  page=page.replace('<body>','<body class="page-'+name+'">',1)
  (p/(name+'.html')).write_text(page,encoding='utf-8')
-print('Generated five pages in seven languages')
+product_template=Path(__file__).with_name('transferhub-product-template.html')
+if product_template.is_file():
+ (p/'transferhub.html').write_text(product_template.read_text(encoding='utf-8'),encoding='utf-8')
+manual_template=Path(__file__).with_name('transferhub-guide-template.html')
+if manual_template.is_file():
+ (p/'transferhub-guide.html').write_text(manual_template.read_text(encoding='utf-8'),encoding='utf-8')
+print('Generated product pages in seven languages and the dedicated TransferHub product page / manual')

@@ -253,3 +253,16 @@ body[class^="page-"] .card{border-radius:24px}
 .family-home .family-node-future h3{font-size:17px;padding:0}
 @media(max-width:980px){.family-home .family-node-grid{grid-template-columns:repeat(3,minmax(0,1fr));padding-inline-start:0}.family-home .family-summary{padding:16px}.family-summary-points li{font-size:13px}}
 @media(max-width:760px){.family-home .family-node-grid{grid-template-columns:1fr}.family-home .family-summary{padding:22px}.family-summary-points li{font-size:16px}.family-home .family-summary .family-summary-title{font-size:17px}.family-home .family-summary .family-summary-en{font-size:14px}}
+
+/* TransferHub manual QR: deep green accent with the shared black/white/grey system. */
+.page-transferhub .transfer-guide-qr{display:grid;grid-template-columns:160px minmax(0,1fr);gap:22px;align-items:center;background:#f8fbf7;border:1px solid #d7e5d4;border-radius:18px;padding:20px}
+.page-transferhub .transfer-guide-qr img{display:block;width:160px;height:160px;object-fit:contain;background:#fff;border:1px solid #d7e5d4;border-radius:10px}
+.page-transferhub .transfer-guide-qr h2{color:#3d713f;margin:0 0 8px}
+.page-transferhub .transfer-guide-qr p{color:#565e56;line-height:1.65;margin:0 0 14px}
+.page-transferhub .transfer-guide-qr .btn{background:#3d713f;border-color:#3d713f;color:#fff}
+@media(max-width:560px){.page-transferhub .transfer-guide-qr{grid-template-columns:1fr;padding:17px}.page-transferhub .transfer-guide-qr img{width:138px;height:138px}}
+
+/* TransferHub product footer wraps cleanly on narrow phones. */
+.page-transferhub footer{display:flex;flex-wrap:wrap;gap:8px 14px}
+.page-transferhub footer p{width:100%;max-width:none;margin:0 0 7px}
+.page-transferhub footer a{margin:0}
